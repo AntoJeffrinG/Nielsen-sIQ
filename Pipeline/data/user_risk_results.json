@@ -1,0 +1,155 @@
+{
+    "total_users_processed": 30,
+    "user_risk_results": [
+        {
+            "user_id": "U10001",
+            "risk_level": "LOW_RISK",
+            "confidence": 0.9981
+        },
+        {
+            "user_id": "U10002",
+            "risk_level": "LOW_RISK",
+            "confidence": 0.9981
+        },
+        {
+            "user_id": "U10003",
+            "risk_level": "LOW_RISK",
+            "confidence": 0.9981
+        },
+        {
+            "user_id": "U10004",
+            "risk_level": "LOW_RISK",
+            "confidence": 0.9981
+        },
+        {
+            "user_id": "U10005",
+            "risk_level": "MEDIUM_RISK",
+            "confidence": 0.9973
+        },
+        {
+            "user_id": "U10006",
+            "risk_level": "LOW_RISK",
+            "confidence": 0.9981
+        },
+        {
+            "user_id": "U10007",
+            "risk_level": "MEDIUM_RISK",
+            "confidence": 0.9974
+        },
+        {
+            "user_id": "U10008",
+            "risk_level": "LOW_RISK",
+            "confidence": 0.9981
+        },
+        {
+            "user_id": "U10009",
+            "risk_level": "MEDIUM_RISK",
+            "confidence": 0.9974
+        },
+        {
+            "user_id": "U10010",
+            "risk_level": "LOW_RISK",
+            "confidence": 0.9981
+        },
+        {
+            "user_id": "U10011",
+            "risk_level": "MEDIUM_RISK",
+            "confidence": 0.9977
+        },
+        {
+            "user_id": "U10012",
+            "risk_level": "HIGH_RISK",
+            "confidence": 0.9979
+        },
+        {
+            "user_id": "U10013",
+            "risk_level": "HIGH_RISK",
+            "confidence": 0.998
+        },
+        {
+            "user_id": "U10014",
+            "risk_level": "MEDIUM_RISK",
+            "confidence": 0.9977
+        },
+        {
+            "user_id": "U10015",
+            "risk_level": "HIGH_RISK",
+            "confidence": 0.998
+        },
+        {
+            "user_id": "U10016",
+            "risk_level": "HIGH_RISK",
+            "confidence": 0.9981
+        },
+        {
+            "user_id": "U10017",
+            "risk_level": "HIGH_RISK",
+            "confidence": 0.9981
+        },
+        {
+            "user_id": "U10018",
+            "risk_level": "HIGH_RISK",
+            "confidence": 0.9981
+        },
+        {
+            "user_id": "U10019",
+            "risk_level": "HIGH_RISK",
+            "confidence": 0.9981
+        },
+        {
+            "user_id": "U10020",
+            "risk_level": "HIGH_RISK",
+            "confidence": 0.9981
+        },
+        {
+            "user_id": "U10021",
+            "risk_level": "HIGH_RISK",
+            "confidence": 0.9981
+        },
+        {
+            "user_id": "U10022",
+            "risk_level": "HIGH_RISK",
+            "confidence": 0.9981
+        },
+        {
+            "user_id": "U10023",
+            "risk_level": "HIGH_RISK",
+            "confidence": 0.9981
+        },
+        {
+            "user_id": "U10024",
+            "risk_level": "HIGH_RISK",
+            "confidence": 0.9981
+        },
+        {
+            "user_id": "U10025",
+            "risk_level": "HIGH_RISK",
+            "confidence": 0.9981
+        },
+        {
+            "user_id": "U10026",
+            "risk_level": "HIGH_RISK",
+            "confidence": 0.9981
+        },
+        {
+            "user_id": "U10027",
+            "risk_level": "HIGH_RISK",
+            "confidence": 0.9981
+        },
+        {
+            "user_id": "U10028",
+            "risk_level": "HIGH_RISK",
+            "confidence": 0.9981
+        },
+        {
+            "user_id": "U10029",
+            "risk_level": "HIGH_RISK",
+            "confidence": 0.9981
+        },
+        {
+            "user_id": "U10030",
+            "risk_level": "HIGH_RISK",
+            "confidence": 0.9981
+        }
+    ]
+}

@@ -1,0 +1,98 @@
+{
+    "incident_metadata": {
+        "incident_id": "AUTO_GENERATED_INCIDENT",
+        "timestamp": "2026-08-23T21:03:33.637642",
+        "environment": "PRODUCTION"
+    },
+    "ai_analysis": {
+        "anomaly_detection": {
+            "prediction": "ANOMALY",
+            "anomaly_score": -0.043,
+            "confidence": 0.96
+        },
+        "root_cause_prediction": {
+            "incident_type": "MASS_LOCKOUT",
+            "confidence": 0.97
+        },
+        "blast_radius_prediction": {
+            "severity": "CRITICAL",
+            "confidence": 0.94,
+            "estimated_impact": {
+                "users_affected": 43820,
+                "applications_affected": 31
+            }
+        }
+    },
+    "authentication_impact": {
+        "total_attempts": 22000,
+        "failed_attempts": 18500,
+        "failure_rate": 0.8409,
+        "affected_users": 17500,
+        "lockout_count": 11000,
+        "failure_velocity": 308.33,
+        "affected_applications": 20
+    },
+    "iam_context": {
+        "lockout_policy": {
+            "threshold": 5,
+            "duration_minutes": 30
+        },
+        "bulk_unlock_available": true,
+        "recent_policy_change": true,
+        "rollback_available": true,
+        "available_actions": [
+            "bulk_user_unlock",
+            "rollback_access_policy",
+            "disable_lockout_temporarily"
+        ]
+    },
+    "identity_provider_context": {
+        "providers": {
+            "OKTA": {
+                "status": "DEGRADED",
+                "failure_rate": 0.84
+            },
+            "ENTRA_ID": {
+                "status": "HEALTHY",
+                "failure_rate": 0.05
+            },
+            "PING_IDENTITY": {
+                "status": "HEALTHY",
+                "failure_rate": 0.04
+            }
+        },
+        "provider_issue_detected": true,
+        "failover_available": true,
+        "recommended_failover_provider": "ENTRA_ID"
+    },
+    "security_context": {
+        "attack_detected": false,
+        "attack_type": null,
+        "security_assessment": "No password spray or brute force indicators detected",
+        "auto_recovery_allowed": true
+    },
+    "application_context": {
+        "critical_apps_affected": [
+            "SAP",
+            "PowerBI",
+            "Salesforce"
+        ],
+        "affected_application_count": 18,
+        "users_impacted": 17500,
+        "business_priority": "HIGH",
+        "maximum_downtime_minutes": 15
+    },
+    "change_management_context": {
+        "recent_change": true,
+        "change_type": "CONDITIONAL_ACCESS_POLICY_UPDATE",
+        "change_time": "2026-08-24T10:00:00Z",
+        "change_owner": "IAM_TEAM",
+        "rollback_available": true
+    },
+    "compliance_context": {
+        "human_approval_required": true,
+        "audit_required": true,
+        "user_notification_required": true,
+        "mass_unlock_requires_approval": true
+    }
+}

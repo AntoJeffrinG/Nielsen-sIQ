@@ -1,0 +1,77 @@
+{
+    "window_start": "2026-08-23T10:00:00Z",
+    "window_end": "2026-08-23T10:05:00Z",
+
+    "total_auth_attempts": 85000,
+
+    "failed_attempts": 73500,
+
+    "successful_attempts": 11500,
+
+    "unique_users": 72000,
+
+    "unique_failed_users": 68000,
+
+    "lockout_count": 42000,
+
+
+    "failure_rate": 0.8647,
+
+    "failure_velocity": 245.0,
+
+
+    "unique_applications": 18,
+
+    "unique_devices": 65000,
+
+    "unique_ips": 54000,
+
+
+    "mfa_attempts": 30000,
+
+    "mfa_failures": 12500,
+
+    "mfa_failure_rate": 0.4166,
+
+
+    "error_code_concentration": 0.91,
+
+    "failure_reason_concentration": 0.88,
+
+
+    "provider_distribution": {
+
+        "OKTA": 0.45,
+
+        "ENTRA_ID": 0.35,
+
+        "PING_IDENTITY": 0.20
+
+    },
+
+
+    "application_distribution": {
+
+        "SAP": 0.30,
+
+        "SALESFORCE": 0.25,
+
+        "POWERBI": 0.20,
+
+        "WORKDAY": 0.15,
+
+        "OTHER": 0.10
+
+    },
+
+
+    "failure_reason_distribution": {
+
+        "INVALID_CREDENTIALS": 0.88,
+
+        "ACCOUNT_LOCKED": 0.08,
+
+        "MFA_FAILURE": 0.04
+
+    }
+}
